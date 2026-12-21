@@ -21,7 +21,8 @@
     "url": "https://github.com/OPEN-ENT-NG/Lystore/issues"
   },
   "resolutions": {
-    "graceful-fs": "^4.2.11"
+    "graceful-fs": "^4.2.11",
+    "node-releases": "2.0.44"
   },
   "homepage": "https://github.com/OPEN-ENT-NG/Lystore#readme",
   "dependencies": {
