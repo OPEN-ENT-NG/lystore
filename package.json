@@ -22,7 +22,8 @@
   },
   "resolutions": {
     "graceful-fs": "^4.2.11",
-    "node-releases": "2.0.44"
+    "node-releases": "2.0.44",
+    "yargs-parser": "21.1.1"
   },
   "homepage": "https://github.com/OPEN-ENT-NG/Lystore#readme",
   "dependencies": {
